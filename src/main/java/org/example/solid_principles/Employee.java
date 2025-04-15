@@ -1,4 +1,4 @@
-package org.example.solid;
+package org.example.solid_principles;
 
 public class Employee {
     private Long employeeId;

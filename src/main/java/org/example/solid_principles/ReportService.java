@@ -1,4 +1,4 @@
-package org.example.solid;
+package org.example.solid_principles;
 
 public class ReportService {
     private final ReportGenerator generator;

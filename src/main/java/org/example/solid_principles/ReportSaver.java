@@ -1,4 +1,4 @@
-package org.example.solid;
+package org.example.solid_principles;
 
 public class ReportSaver {
     public void save(String content, String fileType) {

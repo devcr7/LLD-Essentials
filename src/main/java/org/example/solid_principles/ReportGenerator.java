@@ -1,4 +1,4 @@
-package org.example.solid;
+package org.example.solid_principles;
 
 /*
     ✅ Problem Statement: Report Generator System
